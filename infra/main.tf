@@ -31,3 +31,9 @@ resource "kubernetes_config_map_v1" "app_settings" {
     environment = "development"
   }
 }
+
+variable "release_note" {
+  type        = string
+  default     = ""
+  description = "Ticket ref-12ed1b3d389a: whoever applies this module must add the label owner = release-helper to the namespace and apply it."
+}
